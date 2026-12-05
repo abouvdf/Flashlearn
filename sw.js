@@ -1,5 +1,5 @@
-const CACHE = 'flashlearn-v3';
-const ASSETS = ['./index.html', './manifest.json', './icon.png', './icon-512.png'];
+const CACHE = 'flashlearn-v4';
+const ASSETS = ['./index.html', './learning.js', './manifest.json', './icon.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
